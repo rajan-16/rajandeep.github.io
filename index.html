@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rajandeep Kaur | Teaching Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* ===== GENERAL ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #000000;
+  color: #ffffff;
+}
+
+/* ===== NAVIGATION BUTTONS ===== */
+nav {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0,0,0,0.85);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav button {
+  background: #1ca9c9; /* Sky blue */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+nav button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #1ca9c9;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  display: none;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 30px;
+  animation: fadeUp 0.8s ease;
+}
+
+#home { display: block; }
+
+/* Fade up animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* ===== HOME ===== */
+.home-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-left {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+}
+
+.home-left img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid #1ca9c9;
+  object-fit: cover;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 20px #1ca9c9; }
+  to { box-shadow: 0 0 35px #00ffff; }
+}
+
+.home-right {
+  flex: 1;
+  min-width: 250px;
+  padding: 20px;
+}
+
+.home-right h1 {
+  font-size: 40px;
+  color: #1ca9c9;
+  font-weight: bold;
+}
+
+.home-right p {
+  margin-top: 10px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+.cv-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 30px;
+  background: #00cfff;
+  color: black;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.cv-btn:hover { transform: scale(1.1); }
+
+/* ===== ABOUT ===== */
+h2 {
+  color: #1ca9c9;
+  font-weight: bold;
+}
+
+.about-section p, .about-section ul {
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+/* Subsections */
+.subsection {
+  margin-top: 20px;
+}
+
+/* ===== SKILLS ===== */
+.skills-section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+/* ===== EXPERIENCE ===== */
+.experience-section p {
+  line-height: 1.6;
+}
+
+/* ===== CONTACT ===== */
+.contact-box {
+  background: rgba(28, 169, 201, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(28,169,201,0.3);
+  text-align: center;
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 10px;
+  font-size: 26px;
+  color: white;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  border-radius: 50%;
+  background: #1ca9c9;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 20px #00ffff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <button onclick="showSection('home')">Home</button>
+  <button onclick="showSection('about')">About</button>
+  <button onclick="showSection('skills')">Skills</button>
+  <button onclick="showSection('experience')">Experience</button>
+  <button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section">
+  <div class="home-container">
+    <div class="home-left">
+      <img src="profile.jpg" width="50px" height="50px">
+    </div>
+    <div class="home-right">
+      <h1>Rajandeep Kaur</h1>
+      <p>I am a passionate educator combining teaching and technology to create fun and interactive learning experiences for young students.</p>
+      <a href="Rajandeep_Kaur_CV.pdf" class="cv-btn" download>Download CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about-section">
+  <h2>About Me</h2>
+  <p>I am currently pursuing MSc in Computer Science, with a BSc Non-Medical and a BEd degree. I have 1 year of teaching experience and aim to integrate technology in my teaching to enhance student learning.</p>
+
+  <div class="subsection">
+    <h3 style="color:#00ffff;">Qualifications</h3>
+    <ul>
+      <li>BSc Non-Medical</li>
+      <li>BEd (Bachelor of Education)</li>
+      <li>MSc Computer Science (Ongoing)</li>
+    </ul>
+  </div>
+
+  <div class="subsection">
+    <h3 style="color:#00ffff;">Teaching Methods</h3>
+    <ul>
+      <li>Activity-Based Learning</li>
+      <li>Interactive Technology Integration</li>
+      <li>Student-Centered Approach</li>
+      <li>Online & Offline Assessment</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section skills-section">
+  <h2>Skills</h2>
+  <ul>
+    <li>Lesson Planning & Classroom Management</li>
+    <li>Math & Science Teaching</li>
+    <li>Educational Technology Tools</li>
+    <li>Interactive & Online Teaching</li>
+    <li>Student Assessment & Feedback</li>
+  </ul>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section experience-section">
+  <h2>Experience</h2>
+  <p><strong>Subjects:</strong> Math & Science</p>
+  <p><strong>Level:</strong> Primary</p>
+  <p><strong>Experience:</strong> 1 Year</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <div class="contact-box">
+    <p><strong>Email:</strong> rajansandhu1604@gmail.com</p>
+    <p><strong>Phone:</strong> +447352665653</p>
+    <p><strong>Location:</strong> India</p>
+
+    <div class="social-icons">
+      <a href="mailto:rajansandhu1604@gamil.com" title="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://wa.me/+447352665653" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="rajan-16//github.com" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+©Rajandeep Kaur | Teaching Portfolio
+</footer>
+
+<script>
+function showSection(id) {
+  const sections = document.querySelectorAll('.section');
+  sections.forEach(sec => sec.style.display = 'none');
+  document.getElementById(id).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
